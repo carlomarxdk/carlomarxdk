@@ -30,9 +30,9 @@ I'm a **Postdoctoral Research Associate** at [Northeastern University](https://w
 
 ### 📄 Selected Publications
 
-* Savcisens, Germans, et al. "[Using sequences of life-events to predict human lives](https://life2vec.dk)." Nature Computational Science 4.1 (2024): 43-56.
-* Savcisens, Germans, and Tina Eliassi-Rad. "[Trilemma of Truth in Large Language Models](https://openreview.net/forum?id=z7dLG2ycRf)." Mechanistic Interpretability Workshop at NeurIPS 2025. 2025.
-* Dies, Samantha, Courtney Maynard, Germans Savcisens, and Tina Eliassi-Rad. "[Representational Stability of Truth in Large Language Models](https://arxiv.org/abs/2511.19166)." arXiv preprint arXiv:2511.19166 (2025).
+* Germans Savcisens et al. 2024. [Using sequences of life-events to predict human lives](https://life2vec.dk). Nature Computational Science 4.1.
+* Germans Savcisens and Tina Eliassi-Rad. 2026. [The Trilemma of Truth in Large Language Models.](https://aclanthology.org/2026.emnlp-main.7/) In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP).
+* Samantha Dies, Courtney Maynard, Germans Savcisens, and Tina Eliassi-Rad. 2026. [Epistemic Familiarity is Associated With Belief Stability in Large Language Models](https://aclanthology.org/2026.findings-emnlp.532/). In Findings of the Association for Computational Linguistics: EMNLP 2026.
 
 *(Full list on [Google Scholar](https://scholar.google.com/citations?user=60I1M-oAAAAJ&hl=en) or [ORCID](https://orcid.org/0000-0002-5811-3230).)*
 
